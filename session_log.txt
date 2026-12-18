@@ -1,0 +1,2 @@
+[2026-12-18T16:13:46] MODE=RAG | QUERY=How long does a digital refund take to settle? | OUTPUT=Retrieved 3 chunks
+[2026-12-18T16:13:46] MODE=Classify | QUERY=My pizza arrived cold and soggy today | OUTPUT=Missing Item
